@@ -1,0 +1,31 @@
+# Data and caches
+data/
+hw2/data/
+*.tar.gz
+*.gz
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.pickle
+
+# Model weights and training logs
+*.pt
+*.pth
+*.cbm
+*.bin
+*.safetensors
+catboost_info/
+hw2/catboost_info/
+
+# Python and virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter and OS files
+.ipynb_checkpoints/
+.DS_Store
